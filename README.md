@@ -2,6 +2,8 @@ PKGBUILD
 ========
 Homemade Arch Linux packages for personal needs.
 
+- [gitstatus-simnalamburt](gitstatus-simnalamburt) — Git status daemon with Bash and Zsh bindings
+
 ### Build from source
 Review the package's `PKGBUILD`, then run [`makepkg`] from the directory
 containing it to install dependencies, build the package, and install it.

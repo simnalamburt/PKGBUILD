@@ -1,0 +1,44 @@
+# Maintainer: Jihyeon Kim <simnalamburt@gmail.com>
+# Contributor: Roman Perepelitsa <roman.perepelitsa@gmail.com>
+
+pkgname=gitstatus-simnalamburt
+pkgver=1.5.5+simnalamburt.18.g2124204
+pkgrel=1
+pkgdesc="Fast Git status daemon with Bash and Zsh bindings (simnalamburt fork)"
+arch=('x86_64' 'aarch64' 'i686')
+url='https://github.com/simnalamburt/gitstatus'
+license=('GPL-3.0-or-later')
+depends=('glibc')
+makedepends=('cmake' 'git' 'zsh')
+provides=("gitstatus=$pkgver")
+conflicts=('gitstatus')
+# The upstream build script strips gitstatusd before running its tests.
+options=('!debug')
+
+# Keep this in sync with build.info.
+_libgit2ver=v2.0.0
+source=("gitstatus-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz"
+        "libgit2-$_libgit2ver.tar.gz::https://github.com/libgit2/libgit2/archive/$_libgit2ver.tar.gz")
+noextract=("libgit2-$_libgit2ver.tar.gz")
+sha256sums=('547089117a5bad078da7fddce5348262e77c8300de03abcb40da4f3856c5361b'
+            '8abf4c52a1494031a50ba2e9627027dee21a0c8b146b83b4c913eec21d9782f5')
+
+# GitHub replaces '+' with '-' in the archive directory name.
+_srcdir="gitstatus-${pkgver//+/-}"
+
+build() {
+  cd "$_srcdir"
+  ln -sf "$srcdir/libgit2-$_libgit2ver.tar.gz" deps/
+  ./build
+  make zwc
+}
+
+package() {
+  cd "$_srcdir"
+  local dest="$pkgdir/usr/share/gitstatus"
+  install -Dm755 usrbin/gitstatusd "$dest/usrbin/gitstatusd"
+  install -m755 install "$dest/"
+  install -m644 build.info install.info gitstatus.{plugin,prompt}.{sh,zsh} *.zwc "$dest/"
+  install -d "$pkgdir/usr/bin"
+  ln -s ../share/gitstatus/usrbin/gitstatusd "$pkgdir/usr/bin/gitstatusd"
+}

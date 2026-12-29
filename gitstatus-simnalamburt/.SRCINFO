@@ -1,0 +1,23 @@
+pkgbase = gitstatus-simnalamburt
+	pkgdesc = Fast Git status daemon with Bash and Zsh bindings (simnalamburt fork)
+	pkgver = 1.5.5+simnalamburt.18.g2124204
+	pkgrel = 1
+	url = https://github.com/simnalamburt/gitstatus
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = git
+	makedepends = zsh
+	depends = glibc
+	provides = gitstatus=1.5.5+simnalamburt.18.g2124204
+	conflicts = gitstatus
+	noextract = libgit2-v2.0.0.tar.gz
+	options = !debug
+	source = gitstatus-1.5.5+simnalamburt.18.g2124204.tar.gz::https://github.com/simnalamburt/gitstatus/archive/refs/tags/v1.5.5+simnalamburt.18.g2124204.tar.gz
+	source = libgit2-v2.0.0.tar.gz::https://github.com/libgit2/libgit2/archive/v2.0.0.tar.gz
+	sha256sums = 547089117a5bad078da7fddce5348262e77c8300de03abcb40da4f3856c5361b
+	sha256sums = 8abf4c52a1494031a50ba2e9627027dee21a0c8b146b83b4c913eec21d9782f5
+
+pkgname = gitstatus-simnalamburt
