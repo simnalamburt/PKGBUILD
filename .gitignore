@@ -1,13 +1,14 @@
-/*/pkg/
-/*/src/
-/*/*.tar.gz
-/*/*.tar.gz.sig
-/*/*.tar.bz2
-/*/*.tar.bz2.sig
-/*/*.tar.xz
-/*/*.tar.xz.sig
-/*/*.tar.zst
-/*/*.tar.zst.sig
+# makepkg
+pkg/
+src/
+*.pkg.tar.*
+*.src.tar.*
+*.log
 
-/nouveau-fw/NVIDIA-Linux-x86-*.run
-/nouveau-fw/extract_firmware.py
+# Downloaded sources
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.tar.*.sig
+*.zip
