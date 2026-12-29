@@ -8,14 +8,20 @@ You can download sway-im from AUR:
 paru -S sway-im
 ```
 
-And you can install the pre-build package too:
-```bash
-# You only need to do it once
-sudo pacman-key -r 0F85F46EE242057F
-sudo pacman-key --lsign-key 0F85F46EE242057F
+To install the prebuilt package, run the following commands.
 
-# Install
+```bash
+# Trust the signing key once
+sudo pacman-key -r 13E12F01AD9C017AA999A7FE0F85F46EE242057F
+sudo pacman-key --lsign-key 13E12F01AD9C017AA999A7FE0F85F46EE242057F
+
 sudo pacman -U https://i.hyeon.me/PKGBUILD/sway-im-1:1.5.1.r2.ec36e113-1-x86_64.pkg.tar.zst
+```
+
+Alternatively, run this command in the package directory to build from source.
+
+```bash
+makepkg -si
 ```
 
 #### References
