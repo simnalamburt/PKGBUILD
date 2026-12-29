@@ -2,8 +2,6 @@ PKGBUILD
 ========
 Homemade Arch Linux packages for personal needs.
 
-- [nouveau-fw](nouveau-fw)
-
 You must trust my PGP public key to use these packages.
 
 ```bash
@@ -18,6 +16,7 @@ These packages are outdated, but have been preserved for historical reasons.
 
 - [libsndfile](libsndfile)
 - [nginx-mainline-mod-brotli](nginx-mainline-mod-brotli)
+- [nouveau-fw](nouveau-fw)
 - [npm](npm)
 - [sway-im](sway-im)
 - [yarn](yarn)

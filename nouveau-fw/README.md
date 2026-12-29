@@ -1,3 +1,5 @@
+> **ARCHIVED**: This package is no longer maintained.
+
 nouveau-fw
 ========
 Required firmwares to use hardware video acceleration with Nouveau.
