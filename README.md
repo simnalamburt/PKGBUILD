@@ -3,6 +3,7 @@ PKGBUILD
 Homemade Arch Linux packages for personal needs.
 
 - [gitstatus-simnalamburt](gitstatus-simnalamburt) — Git status daemon with Bash and Zsh bindings
+- [uniqs](uniqs) — Streaming alternative to `uniq(1)`
 
 &nbsp;
 

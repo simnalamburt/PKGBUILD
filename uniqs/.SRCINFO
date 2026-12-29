@@ -1,0 +1,16 @@
+pkgbase = uniqs
+	pkgdesc = uniq(1) alternative with streaming support
+	pkgver = 0.1.3
+	pkgrel = 1
+	url = https://github.com/simnalamburt/uniqs
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	license = Apache-2.0 OR MIT
+	makedepends = cargo
+	depends = glibc
+	depends = libgcc
+	source = uniqs-0.1.3.tar.gz::https://github.com/simnalamburt/uniqs/archive/refs/tags/v0.1.3.tar.gz
+	sha256sums = dc0ca02480fd42fa0ba849be20479107d5f625a42bf5d22ae6c2b01c7b78995e
+
+pkgname = uniqs
