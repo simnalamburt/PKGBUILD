@@ -14,12 +14,12 @@ sudo pacman-key --lsign-key 0F85F46EE242057F
 ### Archives
 These packages are outdated, but have been preserved for historical reasons.
 
-- [libsndfile](libsndfile)
-- [nginx-mainline-mod-brotli](nginx-mainline-mod-brotli)
-- [nouveau-fw](nouveau-fw)
-- [npm](npm)
-- [sway-im](sway-im)
-- [yarn](yarn)
+- [libsndfile](archive/libsndfile)
+- [nginx-mainline-mod-brotli](archive/nginx-mainline-mod-brotli)
+- [nouveau-fw](archive/nouveau-fw)
+- [npm](archive/npm)
+- [sway-im](archive/sway-im)
+- [yarn](archive/yarn)
 
 &nbsp;
 
